@@ -1,0 +1,3 @@
+This is a text from my document called pagecontents
+
+With a new adition: Jinja!!

@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My fruitbasket</title>
+</head>
+<body>
+    <h1>Fruit</h1>
+    <th>
+    {% for product, prijs in mandje.items() %}
+        <td>{{ product|e }}</td>
+        <td>{{ prijs|e }}</td>
+    {% endfor %}
+    </th>
+</body>
+</html>
